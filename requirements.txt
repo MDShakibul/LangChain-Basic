@@ -29,6 +29,7 @@ scikit-learn
 
 # UI
 streamlit
+grandalf
 
 #Variable validation
 pydantic
